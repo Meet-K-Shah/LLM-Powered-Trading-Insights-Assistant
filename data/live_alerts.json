@@ -1,0 +1,207 @@
+{
+  "AAPL": {
+    "live": [
+      "Bollinger Breakout: Price 333.30 above Upper Band - high volatility detected.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction.",
+      "Strong Relative Strength: Outperforming SPY (+0.74%) recently.",
+      "Risk Sentiment Alert: VIX rising quickly (+4.7%). Increased market fear.",
+      "High News Volume: 14 recent headlines detected."
+    ],
+    "live_indicators": {
+      "RSI_14": 60.655733403630265,
+      "MACD_12_26_9": -0.2887821923000047,
+      "MACDs_12_26_9": -0.4749843616454936,
+      "MACDh_12_26_9": 0.18620216934548894,
+      "BBL_20_2.0": 331.07541641152426,
+      "BBU_20_2.0": 333.1501420601555,
+      "BBB_20_2.0": 0.6247051538953012,
+      "BBP_20_2.0": 1.074636670987288,
+      "VWAP": 334.642228087672,
+      "Close": 333.30499267578125
+    },
+    "historical": [
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Weak Volume on Uptrend: Potential trend exhaustion/reversal risk.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction."
+    ],
+    "historical_indicators": {
+      "RSI_14": 32.04301083391202,
+      "MACD_12_26_9": -2.8480171628700646,
+      "MACDs_12_26_9": -2.75114557581097,
+      "MACDh_12_26_9": -0.09687158705909438,
+      "BBL_20_2.0": 329.4077351037809,
+      "BBU_20_2.0": 343.6497325475863,
+      "BBB_20_2.0": 4.2320301395667865,
+      "BBP_20_2.0": 0.27364543403253183,
+      "VWAP": 334.25638825902104,
+      "Close": 333.30499267578125
+    },
+    "updated_at": "19:12:01 ET"
+  },
+  "AMZN": {
+    "live": [
+      "Volume Spike: 4.0x 10-period average. Potential event detected.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction.",
+      "Risk Sentiment Alert: VIX rising quickly (+4.7%). Increased market fear.",
+      "High News Volume: 11 recent headlines detected."
+    ],
+    "live_indicators": {
+      "RSI_14": 47.844334798354765,
+      "MACD_12_26_9": 0.0073430665648288596,
+      "MACDs_12_26_9": 0.04426560474922162,
+      "MACDh_12_26_9": -0.03692253818439276,
+      "BBL_20_2.0": 253.22714934496793,
+      "BBU_20_2.0": 254.6824789509305,
+      "BBB_20_2.0": 0.5730663586139831,
+      "BBP_20_2.0": 0.29398799596739233,
+      "VWAP": 254.3049638000747,
+      "Close": 253.65499877929688
+    },
+    "historical": [
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction."
+    ],
+    "historical_indicators": {
+      "RSI_14": 50.84912707894578,
+      "MACD_12_26_9": 0.03709511452743186,
+      "MACDs_12_26_9": -0.0630112025359096,
+      "MACDh_12_26_9": 0.10010631706334146,
+      "BBL_20_2.0": 250.93273671229272,
+      "BBU_20_2.0": 255.6759134952268,
+      "BBB_20_2.0": 1.8725210400537622,
+      "BBP_20_2.0": 0.5739322381570998,
+      "VWAP": 254.28815234635235,
+      "Close": 253.65499877929688
+    },
+    "updated_at": "19:12:01 ET"
+  },
+  "GOOGL": {
+    "live": [
+      "Bollinger Breakout: Price 267.12 below Lower Band - high volatility detected.",
+      "Volume Spike: 3.4x 10-period average. Potential event detected.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction.",
+      "Risk Sentiment Alert: VIX rising quickly (+4.7%). Increased market fear.",
+      "High News Volume: 7 recent headlines detected."
+    ],
+    "live_indicators": {
+      "RSI_14": 33.01059494366149,
+      "MACD_12_26_9": -0.456724162280409,
+      "MACDs_12_26_9": -0.4261768004329253,
+      "MACDh_12_26_9": -0.030547361847483745,
+      "BBL_20_2.0": 267.17429920543293,
+      "BBU_20_2.0": 269.1149494517937,
+      "BBB_20_2.0": 0.7237326689728693,
+      "BBP_20_2.0": -0.02540344687322212,
+      "VWAP": 270.45942523513673,
+      "Close": 267.125
+    },
+    "historical": [
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction."
+    ],
+    "historical_indicators": {
+      "RSI_14": 36.80823598604929,
+      "MACD_12_26_9": -1.1241773176964216,
+      "MACDs_12_26_9": -1.1611884522247424,
+      "MACDh_12_26_9": 0.03701113452832083,
+      "BBL_20_2.0": 265.5946229655402,
+      "BBU_20_2.0": 272.841506795202,
+      "BBB_20_2.0": 2.6918267289685724,
+      "BBP_20_2.0": 0.2111772550010918,
+      "VWAP": 270.0532377879979,
+      "Close": 267.125
+    },
+    "updated_at": "19:12:01 ET"
+  },
+  "MSFT": {
+    "live": [
+      "MACD Bullish Crossover: Short-term momentum shifting upward.",
+      "Volume Spike: 2.9x 10-period average. Potential event detected.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction.",
+      "Risk Sentiment Alert: VIX rising quickly (+4.7%). Increased market fear.",
+      "High News Volume: 15 recent headlines detected."
+    ],
+    "live_indicators": {
+      "RSI_14": 34.97319479490745,
+      "MACD_12_26_9": -0.9634028087946263,
+      "MACDs_12_26_9": -0.9845507903955012,
+      "MACDh_12_26_9": 0.021147981600874943,
+      "BBL_20_2.0": 427.47654622937335,
+      "BBU_20_2.0": 432.4185282335174,
+      "BBB_20_2.0": 1.1494383793815592,
+      "BBP_20_2.0": 0.29106992181321406,
+      "VWAP": 436.32996095370316,
+      "Close": 428.9150085449219
+    },
+    "historical": [
+      "RSI Oversold (20.8): Potential for a short-term bounce.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction."
+    ],
+    "historical_indicators": {
+      "RSI_14": 20.771641962430806,
+      "MACD_12_26_9": -4.252624411883971,
+      "MACDs_12_26_9": -3.9994951703257327,
+      "MACDh_12_26_9": -0.2531292415582387,
+      "BBL_20_2.0": 426.83986261151716,
+      "BBU_20_2.0": 445.3400720808657,
+      "BBB_20_2.0": 4.242291924744529,
+      "BBP_20_2.0": 0.1121687804045057,
+      "VWAP": 435.79691462355856,
+      "Close": 428.9150085449219
+    },
+    "updated_at": "19:12:01 ET"
+  },
+  "TSLA": {
+    "live": [
+      "Volume Spike: 3.3x 10-period average. Potential event detected.",
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction.",
+      "Risk Sentiment Alert: VIX rising quickly (+4.7%). Increased market fear.",
+      "High News Volume: 35 recent headlines detected."
+    ],
+    "live_indicators": {
+      "RSI_14": 39.715864766810654,
+      "MACD_12_26_9": -0.2851288047253888,
+      "MACDs_12_26_9": -0.02894461536705952,
+      "MACDh_12_26_9": -0.2561841893583293,
+      "BBL_20_2.0": 362.3278346086404,
+      "BBU_20_2.0": 367.31991319409406,
+      "BBB_20_2.0": 1.3683530444620282,
+      "BBP_20_2.0": 0.10960672633519604,
+      "VWAP": 365.1186219419151,
+      "Close": 362.875
+    },
+    "historical": [
+      "Price Below VWAP: Suggests weakness or intraday selling pressure.",
+      "Approaching Market Close: Volatility typically increases in the final 30 minutes.",
+      "Monday Trading Context: Watch for gap fill or weekend news reaction."
+    ],
+    "historical_indicators": {
+      "RSI_14": 59.5964606195265,
+      "MACD_12_26_9": 3.4305714455117595,
+      "MACDs_12_26_9": 3.0317289742886744,
+      "MACDh_12_26_9": 0.39884247122308514,
+      "BBL_20_2.0": 343.81026984856464,
+      "BBU_20_2.0": 373.5419915039745,
+      "BBB_20_2.0": 8.28929474602948,
+      "BBP_20_2.0": 0.6412252331834416,
+      "VWAP": 364.56623367947117,
+      "Close": 362.875
+    },
+    "updated_at": "19:12:01 ET"
+  }
+}
