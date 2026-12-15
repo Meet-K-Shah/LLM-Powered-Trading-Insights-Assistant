@@ -10,3 +10,4 @@ pandas-ta
 faiss-cpu
 sentence-transformers
 pytz
+"dash[diskcache]"
